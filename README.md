@@ -1,6 +1,6 @@
 # Liran Ben-Zion — Applied AI Portfolio
 
-Public portfolio with interactive, synthetic research demonstrations. The Agent Eval Lab, Secure Hybrid RAG and Trust Boundary Lab report snapshots are copied from their source repositories for self-contained hosting.
+Public portfolio with interactive, synthetic research demonstrations. The Agent Eval Lab (execution benchmark and original trace report), Secure Hybrid RAG and Trust Boundary Lab report snapshots are copied from their source repositories for self-contained hosting.
 
 - [Agent Eval Lab](https://github.com/Liranbz/agent-eval-lab)
 - [Secure Hybrid RAG](https://github.com/Liranbz/secure-hybrid-rag)
